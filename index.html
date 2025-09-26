@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthicck's website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --card-background: rgba(255, 255, 255, 0.15);
+            --text-color: #f0f2f5;
+            --primary-font: 'Inter', sans-serif;
+            --shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            --border-radius-lg: 24px;
+            --border-radius-md: 16px;
+        }
+
+        body {
+            font-family: var(--primary-font);
+            /* Animated Bluish-Purple Gradient Background */
+            background: linear-gradient(-45deg, #4e54c8, #8f94fb, #6d23b6, #480d76);
+            background-size: 400% 400%;
+            animation: gradientAnimation 20s ease infinite;
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem;
+            box-sizing: border-box;
+        }
+
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        main {
+            text-align: center;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .profile-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.5);
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-pic:hover {
+            transform: scale(1.05);
+        }
+
+        .profile-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 1.5rem 0 0.5rem;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .profile-header p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 0;
+        }
+
+        .links-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            width: 100%;
+        }
+
+        .link-card {
+            background: var(--card-background);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.45);
+        }
+
+        .link-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header class="profile-header">
+            <img class="profile-pic" src="kar.jpg" alt="Profile picture of Karthicck">
+            <h1>Karthicck's Hub</h1>
+            <p>This website is under development.</p>
+        </header>
+
+        <div class="links-container">
+            <a href="file:///D:/project/ai%20index.html" target="_blank" rel="noopener noreferrer" class="link-card">
+                <img src="ai.jpg" alt="Link to AI Project">
+            </a>
+
+            <a href="https://www.instagram.com/karthicck7/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <img src="ig.jpg" alt="Link to Instagram Profile">
+            </a>
+
+            <a href="https://drive.google.com/drive/folders/1dGFEtF_00lLU2hkwksuT5M5ucskybwRe?usp=drive_link" target="_blank" rel="noopener noreferrer" class="link-card">
+                <img src="imp docs.png" alt="Link to Important Documents on Google Drive">
+            </a>
+        </div>
+    </main>
+</body>
+</html>
